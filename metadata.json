@@ -1,0 +1,6 @@
+{
+  "name": "Sri Lanka Travel Explorer",
+  "description": "Explore Sri Lanka's beautiful beaches, historic ancient cities, and wildlife parks with interactive maps, virtual mobile tours, and high-quality image and video showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
